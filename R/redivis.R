@@ -3,10 +3,11 @@ metalab_site_url <- "https://langcog.github.io/metalab"
 ## fallback used if the served versions.json is unreachable; keep in sync at
 ## each release
 metalab_builtin_versions <- list(
-  current = "2026.1",
+  current = "2026.2",
   releases = list(
     "2023.1" = list(redivis_version = "v1.0"),
-    "2026.1" = list(redivis_version = "v1.1")
+    "2026.1" = list(redivis_version = "v1.1"),
+    "2026.2" = list(redivis_version = "v1.2")
   )
 )
 
