@@ -129,3 +129,11 @@ data-access message), the dataset(s) you analyzed (citations are in the
 registry's `full_citation` column), and the MetaLab platform papers — see
 [metalab.stanford.edu](https://metalab.stanford.edu) for the current
 citation policy.
+
+## License
+
+Unless otherwise stated, MetaLab and its datasets are licensed under a
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+You may reuse and adapt the data for any purpose, provided you give credit
+by citing MetaLab and the original meta-analyses as above. The metalabr code
+itself is MIT-licensed.

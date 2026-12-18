@@ -71,3 +71,11 @@ Bergmann, C., Tsuji, S., Piccinini, P.E., Lewis, M.L., Braginsky, M., Frank,
 M.C., & Cristia, A. (2018). Promoting replicability in developmental research
 through meta-analyses: Insights from language acquisition research. *Child
 Development, 89*, 1996-2009.
+
+## License
+
+The metalabr code is released under the MIT license (see `LICENSE.md`).
+Unless otherwise stated, MetaLab and its datasets are licensed under a
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/):
+you may reuse and adapt the data for any purpose, provided you give credit by
+citing MetaLab and the original meta-analyses as described above.
